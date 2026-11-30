@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">wngds</h1>
+<p align="center"><strong>Разработка игр · Unreal Engine 5</strong></p>
 
-<!--
-**wngds/wngds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Сейчас в работе
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Делаю игровой прототип: от управления персонажем и первых заданий до 3D-моделей и окружения.
+
+| Инструмент | Что с ним делаю |
+| :--- | :--- |
+| **Unreal Engine 5** | Собираю игровые сцены и проверяю механики в движке |
+| **C++** | Пишу игровые системы и инструменты для прототипов |
+| **Blender** | Моделирую персонажей и готовлю ассеты для импорта |
+
+### Что мне интересно
+
+Как управление, свет и детали окружения влияют на то, как ощущается игровой мир.
